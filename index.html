@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="add">+</button>
+    <div id="numero">0</div>
+    <button id="reduce">-</button>
+
+    <script>
+        let add = document.getElementById("add")
+        let numero = document.getElementById("numero")
+        let reduce = document.getElementById("reduce")
+
+        add.addEventListener("click", () => {
+        numero.textContent = parseInt(numero.textContent) + 1
+        })
+        reduce.addEventListener("click", () => {
+        if(numero.textContent > 0){
+        numero.textContent = parseInt(numero.textContent) - 1
+        }
+        })
+    </script>
+</body>
+</html>
